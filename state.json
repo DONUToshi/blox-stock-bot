@@ -10,12 +10,12 @@
     "spring"
   ],
   "mirage": [
-    "blade",
-    "bomb",
-    "dough",
-    "eagle",
-    "light",
+    "dark",
+    "flame",
     "rocket",
+    "rubber",
+    "sand",
+    "smoke",
     "spin"
   ]
 }
