@@ -1,17 +1,17 @@
 {
   "normal": [
-    "bomb",
+    "buddha",
+    "flame",
+    "light",
     "rocket",
-    "sand",
-    "spike",
+    "rubber",
     "spin"
   ],
   "mirage": [
-    "blade",
-    "dark",
-    "pain",
+    "bomb",
+    "light",
+    "lightning",
     "rocket",
-    "sand",
     "smoke",
     "spin",
     "spring"
