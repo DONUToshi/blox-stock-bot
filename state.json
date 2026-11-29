@@ -8,11 +8,11 @@
     "spin"
   ],
   "mirage": [
-    "bomb",
+    "dark",
+    "diamond",
+    "eagle",
     "light",
-    "lightning",
     "rocket",
-    "smoke",
     "spin",
     "spring"
   ]
