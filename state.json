@@ -8,9 +8,13 @@
     "spin"
   ],
   "mirage": [
-    "bomb",
-    "diamond",
+    "eagle",
+    "love",
+    "phoenix",
+    "quake",
     "rocket",
-    "spin"
+    "smoke",
+    "spin",
+    "spirit"
   ]
 }
