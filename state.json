@@ -7,13 +7,12 @@
     "spin"
   ],
   "mirage": [
-    "buddha",
+    "blade",
+    "dark",
     "flame",
-    "phoenix",
+    "pain",
     "rocket",
-    "spike",
-    "spin",
-    "spring",
-    "t-rex"
+    "rubber",
+    "spin"
   ]
 }
