@@ -8,10 +8,12 @@
     "spring"
   ],
   "mirage": [
-    "dark",
-    "ice",
-    "light",
+    "creation",
+    "magma",
     "rocket",
+    "sand",
+    "smoke",
+    "spike",
     "spin"
   ]
 }
