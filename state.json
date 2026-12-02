@@ -7,10 +7,12 @@
   ],
   "mirage": [
     "blade",
-    "ghost",
+    "dark",
+    "eagle",
     "rocket",
-    "sand",
+    "rubber",
     "smoke",
+    "spike",
     "spin",
     "spring"
   ]
