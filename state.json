@@ -7,12 +7,9 @@
     "spin"
   ],
   "mirage": [
-    "blade",
-    "flame",
-    "ice",
-    "phoenix",
+    "bomb",
+    "ghost",
     "rocket",
-    "smoke",
     "spin",
     "spring"
   ]
