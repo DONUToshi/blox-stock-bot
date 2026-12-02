@@ -6,14 +6,9 @@
     "spin"
   ],
   "mirage": [
-    "dark",
-    "flame",
-    "ghost",
-    "light",
+    "creation",
     "rocket",
-    "sand",
     "smoke",
-    "spike",
     "spin"
   ]
 }
