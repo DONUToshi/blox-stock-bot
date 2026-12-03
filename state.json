@@ -5,12 +5,14 @@
     "spin"
   ],
   "mirage": [
-    "gas",
+    "blade",
+    "bomb",
+    "diamond",
+    "flame",
     "light",
-    "love",
-    "phoenix",
+    "portal",
     "rocket",
-    "spider",
+    "rubber",
     "spin"
   ]
 }
