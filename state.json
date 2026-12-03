@@ -7,11 +7,11 @@
     "spin"
   ],
   "mirage": [
-    "bomb",
-    "buddha",
-    "eagle",
-    "flame",
+    "blade",
+    "dark",
+    "ghost",
     "light",
+    "portal",
     "rocket",
     "spin"
   ]
