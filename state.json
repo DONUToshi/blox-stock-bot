@@ -7,11 +7,12 @@
   ],
   "mirage": [
     "blade",
-    "dark",
+    "diamond",
     "eagle",
-    "light",
     "rocket",
-    "smoke",
-    "spin"
+    "rubber",
+    "spin",
+    "spring",
+    "tiger"
   ]
 }
