@@ -8,12 +8,11 @@
     "spring"
   ],
   "mirage": [
-    "bomb",
-    "dark",
-    "magma",
+    "ice",
+    "light",
     "rocket",
-    "smoke",
-    "spin",
-    "spring"
+    "rubber",
+    "shadow",
+    "spin"
   ]
 }
