@@ -1,18 +1,16 @@
 {
   "normal": [
-    "blade",
+    "portal",
     "rocket",
-    "sand",
     "spin"
   ],
   "mirage": [
     "blade",
-    "diamond",
-    "eagle",
+    "portal",
     "rocket",
-    "rubber",
-    "spin",
-    "spring",
-    "tiger"
+    "sand",
+    "sound",
+    "spike",
+    "spin"
   ]
 }
