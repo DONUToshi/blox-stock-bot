@@ -9,11 +9,11 @@
   ],
   "mirage": [
     "blade",
-    "buddha",
-    "flame",
-    "ice",
+    "bomb",
+    "dark",
+    "magma",
+    "phoenix",
     "rocket",
-    "smoke",
     "spin"
   ]
 }
