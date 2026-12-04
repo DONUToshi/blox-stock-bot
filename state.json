@@ -5,11 +5,13 @@
     "spin"
   ],
   "mirage": [
-    "dark",
+    "blade",
+    "bomb",
+    "buddha",
+    "eagle",
     "flame",
-    "light",
-    "pain",
     "rocket",
+    "rubber",
     "sand",
     "spin"
   ]
