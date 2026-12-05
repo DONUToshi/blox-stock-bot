@@ -5,12 +5,13 @@
     "spin"
   ],
   "mirage": [
+    "blade",
     "creation",
-    "ice",
-    "love",
+    "diamond",
     "rocket",
-    "smoke",
+    "sound",
     "spin",
+    "spirit",
     "spring"
   ]
 }
