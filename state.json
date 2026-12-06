@@ -7,13 +7,12 @@
     "spring"
   ],
   "mirage": [
+    "blade",
+    "buddha",
     "creation",
-    "light",
-    "magma",
+    "diamond",
+    "eagle",
     "rocket",
-    "smoke",
-    "spin",
-    "spirit",
-    "spring"
+    "spin"
   ]
 }
