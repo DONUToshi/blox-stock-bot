@@ -6,12 +6,14 @@
     "spin"
   ],
   "mirage": [
-    "bomb",
-    "dark",
-    "lightning",
+    "diamond",
+    "ice",
+    "magma",
+    "portal",
     "rocket",
     "rubber",
     "smoke",
+    "spike",
     "spin"
   ]
 }
