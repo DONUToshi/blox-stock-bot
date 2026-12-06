@@ -7,14 +7,12 @@
     "spring"
   ],
   "mirage": [
-    "dark",
-    "ghost",
-    "light",
-    "phoenix",
+    "blade",
+    "flame",
     "rocket",
-    "sand",
-    "smoke",
+    "rubber",
     "spike",
-    "spin"
+    "spin",
+    "spring"
   ]
 }
