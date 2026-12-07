@@ -9,11 +9,10 @@
   ],
   "mirage": [
     "blade",
-    "eagle",
     "flame",
-    "light",
     "rocket",
-    "rubber",
+    "sand",
+    "spike",
     "spin"
   ]
 }
