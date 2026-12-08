@@ -2,16 +2,16 @@
   "normal": [
     "rocket",
     "smoke",
-    "spin",
-    "spring"
+    "spin"
   ],
   "mirage": [
-    "bomb",
-    "eagle",
-    "flame",
-    "light",
+    "blade",
+    "buddha",
+    "diamond",
     "rocket",
-    "smoke",
-    "spin"
+    "rubber",
+    "spike",
+    "spin",
+    "spring"
   ]
 }
