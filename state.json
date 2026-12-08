@@ -1,17 +1,18 @@
 {
   "normal": [
-    "diamond",
+    "blade",
+    "portal",
     "rocket",
-    "spin"
-  ],
-  "mirage": [
-    "creation",
-    "gas",
-    "love",
-    "quake",
-    "rocket",
-    "smoke",
     "spin",
     "spring"
+  ],
+  "mirage": [
+    "blade",
+    "dark",
+    "flame",
+    "portal",
+    "rocket",
+    "spike",
+    "spin"
   ]
 }
