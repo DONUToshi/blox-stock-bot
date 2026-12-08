@@ -8,11 +8,11 @@
   ],
   "mirage": [
     "blade",
-    "dark",
     "flame",
-    "portal",
+    "light",
     "rocket",
-    "spike",
+    "sand",
+    "smoke",
     "spin"
   ]
 }
