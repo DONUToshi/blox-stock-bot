@@ -9,11 +9,12 @@
     "spin"
   ],
   "mirage": [
-    "dark",
-    "eagle",
+    "diamond",
+    "light",
     "rocket",
     "sand",
-    "spike",
+    "smoke",
+    "sound",
     "spin"
   ]
 }
