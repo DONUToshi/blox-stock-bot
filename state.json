@@ -6,9 +6,12 @@
     "spring"
   ],
   "mirage": [
-    "quake",
+    "blade",
+    "ice",
+    "light",
+    "magma",
     "rocket",
-    "rubber",
-    "spin"
+    "spin",
+    "spring"
   ]
 }
