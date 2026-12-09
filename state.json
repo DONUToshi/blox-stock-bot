@@ -9,10 +9,11 @@
   ],
   "mirage": [
     "blade",
-    "diamond",
-    "eagle",
+    "ghost",
     "light",
     "rocket",
+    "smoke",
+    "spike",
     "spin",
     "spring"
   ]
