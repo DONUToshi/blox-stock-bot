@@ -1,20 +1,14 @@
 {
   "normal": [
-    "blade",
-    "creation",
+    "lightning",
     "rocket",
-    "spider",
     "spin",
     "spring"
   ],
   "mirage": [
-    "blade",
-    "bomb",
-    "dark",
-    "light",
-    "magma",
+    "quake",
     "rocket",
-    "spike",
+    "rubber",
     "spin"
   ]
 }
