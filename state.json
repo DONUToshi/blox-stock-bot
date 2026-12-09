@@ -6,12 +6,12 @@
     "spin"
   ],
   "mirage": [
-    "bomb",
-    "diamond",
+    "blade",
+    "dark",
     "flame",
+    "ghost",
     "rocket",
-    "sand",
-    "smoke",
-    "spin"
+    "spin",
+    "spring"
   ]
 }
