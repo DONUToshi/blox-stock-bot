@@ -8,14 +8,13 @@
     "spring"
   ],
   "mirage": [
-    "diamond",
-    "flame",
-    "ghost",
-    "ice",
+    "blade",
+    "bomb",
+    "dark",
+    "light",
     "magma",
     "rocket",
-    "rubber",
-    "smoke",
+    "spike",
     "spin"
   ]
 }
