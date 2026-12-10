@@ -8,12 +8,6 @@
     "spring"
   ],
   "mirage": [
-    "blade",
-    "bomb",
-    "flame",
-    "ghost",
-    "ice",
-    "magma",
     "rocket",
     "spin",
     "spring"
