@@ -9,13 +9,10 @@
     "spin"
   ],
   "mirage": [
-    "buddha",
-    "flame",
-    "magma",
-    "phoenix",
+    "bomb",
+    "light",
+    "quake",
     "rocket",
-    "rubber",
-    "smoke",
     "spin"
   ]
 }
