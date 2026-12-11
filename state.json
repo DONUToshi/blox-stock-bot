@@ -6,12 +6,15 @@
     "spin"
   ],
   "mirage": [
-    "bomb",
-    "creation",
+    "blade",
+    "dough",
+    "eagle",
+    "flame",
     "magma",
     "rocket",
     "smoke",
-    "sound",
-    "spin"
+    "spike",
+    "spin",
+    "yeti"
   ]
 }
