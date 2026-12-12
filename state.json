@@ -6,11 +6,11 @@
   ],
   "mirage": [
     "blade",
-    "bomb",
-    "eagle",
-    "light",
-    "mammoth",
+    "portal",
     "rocket",
-    "spin"
+    "sand",
+    "spider",
+    "spin",
+    "spring"
   ]
 }
