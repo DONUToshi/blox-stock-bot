@@ -6,12 +6,13 @@
     "spin"
   ],
   "mirage": [
-    "blade",
-    "eagle",
-    "quake",
+    "bomb",
+    "flame",
+    "ice",
+    "magma",
+    "mammoth",
     "rocket",
     "smoke",
-    "spin",
-    "spring"
+    "spin"
   ]
 }
