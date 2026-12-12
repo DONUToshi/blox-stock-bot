@@ -7,11 +7,13 @@
     "spin"
   ],
   "mirage": [
-    "flame",
+    "bomb",
+    "creation",
+    "eagle",
     "light",
-    "magma",
     "rocket",
     "sand",
+    "spike",
     "spin",
     "spring"
   ]
