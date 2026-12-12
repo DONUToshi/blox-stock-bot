@@ -5,9 +5,12 @@
     "spin"
   ],
   "mirage": [
-    "blade",
-    "buddha",
+    "bomb",
+    "ghost",
+    "light",
     "rocket",
-    "spin"
+    "rubber",
+    "spin",
+    "spring"
   ]
 }
