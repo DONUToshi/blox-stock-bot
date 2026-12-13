@@ -8,12 +8,12 @@
     "spin"
   ],
   "mirage": [
-    "dark",
+    "blade",
+    "bomb",
     "eagle",
-    "ice",
     "rocket",
-    "smoke",
-    "spin",
-    "spring"
+    "sand",
+    "spike",
+    "spin"
   ]
 }
