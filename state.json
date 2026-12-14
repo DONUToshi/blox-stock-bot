@@ -8,11 +8,13 @@
     "spin"
   ],
   "mirage": [
-    "creation",
-    "dark",
-    "eagle",
+    "blade",
+    "flame",
+    "ice",
+    "light",
     "rocket",
-    "sand",
+    "smoke",
+    "spike",
     "spin"
   ]
 }
