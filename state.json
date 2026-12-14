@@ -1,15 +1,21 @@
 {
   "normal": [
-    "buddha",
-    "dark",
+    "blade",
+    "flame",
+    "love",
+    "magma",
     "rocket",
-    "smoke",
-    "spike",
+    "rubber",
     "spin"
   ],
   "mirage": [
+    "dark",
+    "eagle",
+    "ice",
     "light",
     "rocket",
+    "rubber",
+    "spike",
     "spin"
   ]
 }
