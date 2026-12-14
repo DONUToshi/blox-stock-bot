@@ -5,12 +5,14 @@
     "spin"
   ],
   "mirage": [
-    "dough",
+    "bomb",
+    "diamond",
     "flame",
+    "magma",
     "rocket",
+    "rubber",
     "sand",
-    "spike",
-    "spin",
-    "spring"
+    "smoke",
+    "spin"
   ]
 }
