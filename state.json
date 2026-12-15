@@ -7,13 +7,13 @@
     "spin"
   ],
   "mirage": [
-    "creation",
-    "diamond",
-    "eagle",
-    "mammoth",
+    "blade",
+    "dark",
+    "flame",
+    "quake",
     "rocket",
-    "rubber",
-    "spin",
-    "spring"
+    "spider",
+    "spike",
+    "spin"
   ]
 }
