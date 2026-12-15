@@ -8,11 +8,11 @@
   ],
   "mirage": [
     "blade",
-    "bomb",
+    "diamond",
     "flame",
-    "love",
+    "light",
     "rocket",
-    "sand",
+    "spike",
     "spin",
     "spring"
   ]
