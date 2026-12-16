@@ -9,12 +9,11 @@
     "spin"
   ],
   "mirage": [
-    "dark",
-    "diamond",
-    "ghost",
-    "light",
+    "bomb",
+    "buddha",
     "quake",
     "rocket",
+    "smoke",
     "spin",
     "spring"
   ]
