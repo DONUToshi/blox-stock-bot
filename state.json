@@ -6,11 +6,13 @@
     "spin"
   ],
   "mirage": [
-    "magma",
-    "quake",
+    "blade",
+    "dark",
+    "dough",
+    "ghost",
+    "gravity",
     "rocket",
-    "rubber",
-    "sand",
+    "smoke",
     "spin",
     "spring"
   ]
