@@ -1,17 +1,21 @@
 {
   "normal": [
+    "dark",
+    "ice",
+    "light",
     "rocket",
-    "smoke",
-    "sound",
+    "spider",
+    "spike",
     "spin"
   ],
   "mirage": [
-    "dough",
-    "ice",
+    "dark",
+    "diamond",
+    "ghost",
+    "light",
     "quake",
     "rocket",
-    "smoke",
-    "spike",
-    "spin"
+    "spin",
+    "spring"
   ]
 }
