@@ -9,13 +9,12 @@
     "spin"
   ],
   "mirage": [
-    "flame",
-    "ghost",
+    "creation",
+    "light",
     "magma",
+    "mammoth",
     "rocket",
-    "spider",
     "spike",
-    "spin",
-    "spring"
+    "spin"
   ]
 }
