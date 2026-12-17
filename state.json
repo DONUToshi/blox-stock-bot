@@ -1,13 +1,19 @@
 {
   "normal": [
-    "bomb",
-    "creation",
+    "light",
+    "mammoth",
     "rocket",
+    "spider",
     "spin"
   ],
   "mirage": [
-    "love",
+    "blade",
+    "creation",
+    "eagle",
+    "portal",
     "rocket",
-    "spin"
+    "spike",
+    "spin",
+    "spring"
   ]
 }
