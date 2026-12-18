@@ -1,18 +1,18 @@
 {
   "normal": [
-    "bomb",
-    "flame",
+    "dark",
     "rocket",
-    "rubber",
-    "smoke",
-    "spin"
+    "spike",
+    "spin",
+    "spring"
   ],
   "mirage": [
     "blade",
-    "quake",
+    "bomb",
+    "diamond",
+    "kitsune",
+    "magma",
     "rocket",
-    "sand",
-    "spin",
-    "spring"
+    "spin"
   ]
 }
