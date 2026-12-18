@@ -1,20 +1,18 @@
 {
   "normal": [
+    "magma",
+    "rocket",
+    "shadow",
+    "spike",
+    "spin"
+  ],
+  "mirage": [
+    "buddha",
+    "creation",
     "dark",
     "rocket",
     "spike",
     "spin",
-    "spring"
-  ],
-  "mirage": [
-    "flame",
-    "ghost",
-    "love",
-    "quake",
-    "rocket",
-    "sand",
-    "spider",
-    "spin",
-    "spring"
+    "spirit"
   ]
 }
