@@ -9,12 +9,11 @@
   ],
   "mirage": [
     "blade",
-    "bomb",
-    "dark",
+    "eagle",
     "flame",
-    "ice",
+    "light",
     "rocket",
-    "sand",
+    "rubber",
     "smoke",
     "spin"
   ]
