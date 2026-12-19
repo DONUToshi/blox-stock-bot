@@ -10,11 +10,9 @@
   ],
   "mirage": [
     "blade",
-    "blizzard",
+    "creation",
+    "dark",
     "rocket",
-    "smoke",
-    "spin",
-    "spirit",
-    "spring"
+    "spin"
   ]
 }
