@@ -1,15 +1,18 @@
 {
   "normal": [
+    "blade",
+    "eagle",
+    "rocket",
+    "spin"
+  ],
+  "mirage": [
+    "blade",
+    "diamond",
     "flame",
+    "light",
     "rocket",
     "sand",
     "spin",
     "spring"
-  ],
-  "mirage": [
-    "light",
-    "magma",
-    "rocket",
-    "spin"
   ]
 }
