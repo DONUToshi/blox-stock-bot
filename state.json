@@ -1,11 +1,10 @@
 {
   "normal": [
-    "blade",
     "dark",
-    "diamond",
-    "flame",
-    "quake",
+    "light",
     "rocket",
+    "sand",
+    "smoke",
     "spin"
   ],
   "mirage": [
