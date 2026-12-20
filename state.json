@@ -10,11 +10,12 @@
   ],
   "mirage": [
     "blade",
-    "bomb",
-    "eagle",
-    "phoenix",
+    "blizzard",
+    "dark",
+    "diamond",
+    "ice",
     "rocket",
-    "spin",
-    "spring"
+    "spike",
+    "spin"
   ]
 }
