@@ -1,19 +1,22 @@
 {
   "normal": [
-    "bomb",
-    "creation",
-    "kitsune",
+    "blade",
+    "buddha",
+    "dark",
+    "eagle",
+    "light",
     "rocket",
+    "sand",
+    "spike",
     "spin"
   ],
   "mirage": [
+    "blade",
     "bomb",
-    "control",
-    "creation",
-    "ice",
+    "flame",
+    "magma",
     "rocket",
     "smoke",
-    "spin",
-    "spring"
+    "spin"
   ]
 }
