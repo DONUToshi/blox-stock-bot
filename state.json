@@ -8,10 +8,11 @@
     "spring"
   ],
   "mirage": [
+    "blade",
     "bomb",
-    "buddha",
+    "flame",
     "rocket",
-    "smoke",
+    "sand",
     "spike",
     "spin",
     "spring"
