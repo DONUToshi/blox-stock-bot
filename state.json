@@ -8,11 +8,11 @@
   ],
   "mirage": [
     "bomb",
-    "dark",
-    "light",
+    "control",
+    "creation",
+    "ice",
     "rocket",
     "smoke",
-    "spike",
     "spin",
     "spring"
   ]
