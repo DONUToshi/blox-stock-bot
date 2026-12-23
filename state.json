@@ -8,11 +8,10 @@
   "mirage": [
     "blade",
     "dark",
-    "eagle",
-    "phoenix",
+    "light",
     "rocket",
-    "sand",
-    "spider",
+    "smoke",
+    "sound",
     "spin"
   ]
 }
