@@ -1,21 +1,18 @@
 {
   "normal": [
-    "blade",
-    "buddha",
-    "dark",
-    "magma",
+    "bomb",
+    "ice",
     "rocket",
-    "sand",
-    "smoke",
+    "rubber",
     "spin"
   ],
   "mirage": [
     "gravity",
     "light",
-    "lightning",
+    "magma",
     "rocket",
-    "sand",
-    "shadow",
+    "smoke",
+    "sound",
     "spin"
   ]
 }
