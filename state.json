@@ -10,12 +10,12 @@
     "spin"
   ],
   "mirage": [
-    "blade",
-    "dark",
-    "ice",
+    "gravity",
+    "light",
+    "lightning",
     "rocket",
     "sand",
-    "smoke",
+    "shadow",
     "spin"
   ]
 }
