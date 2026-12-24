@@ -7,12 +7,12 @@
     "spin"
   ],
   "mirage": [
-    "gravity",
-    "light",
-    "magma",
+    "blade",
+    "eagle",
+    "flame",
+    "ice",
+    "love",
     "rocket",
-    "smoke",
-    "sound",
     "spin"
   ]
 }
