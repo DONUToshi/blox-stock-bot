@@ -8,13 +8,11 @@
   ],
   "mirage": [
     "bomb",
+    "creation",
     "dark",
-    "flame",
-    "gravity",
-    "ice",
-    "love",
-    "magma",
     "rocket",
+    "rubber",
+    "spike",
     "spin"
   ]
 }
