@@ -7,11 +7,14 @@
   ],
   "mirage": [
     "blade",
-    "gas",
-    "gravity",
-    "magma",
+    "creation",
+    "diamond",
+    "portal",
     "rocket",
+    "smoke",
+    "spike",
     "spin",
-    "spring"
+    "spring",
+    "t-rex"
   ]
 }
