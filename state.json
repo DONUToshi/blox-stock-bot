@@ -8,11 +8,14 @@
   ],
   "mirage": [
     "bomb",
-    "dough",
+    "creation",
+    "flame",
     "ghost",
     "ice",
+    "magma",
     "rocket",
-    "spider",
-    "spin"
+    "smoke",
+    "spin",
+    "spring"
   ]
 }
