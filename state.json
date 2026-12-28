@@ -9,8 +9,12 @@
     "spin"
   ],
   "mirage": [
+    "blade",
+    "buddha",
+    "ghost",
+    "light",
     "rocket",
-    "smoke",
+    "sand",
     "spin"
   ]
 }
