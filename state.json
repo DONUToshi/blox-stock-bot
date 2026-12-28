@@ -8,11 +8,12 @@
     "spring"
   ],
   "mirage": [
-    "blizzard",
-    "ice",
+    "blade",
+    "bomb",
+    "eagle",
+    "light",
     "rocket",
     "rubber",
-    "smoke",
     "spin",
     "spring"
   ]
