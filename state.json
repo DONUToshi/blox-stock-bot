@@ -8,12 +8,10 @@
     "t-rex"
   ],
   "mirage": [
-    "bomb",
+    "dark",
     "flame",
-    "ghost",
+    "light",
     "rocket",
-    "shadow",
-    "spin",
-    "spring"
+    "spin"
   ]
 }
