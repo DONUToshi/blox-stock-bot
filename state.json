@@ -13,10 +13,10 @@
   "mirage": [
     "bomb",
     "flame",
-    "love",
+    "light",
+    "portal",
+    "quake",
     "rocket",
-    "rubber",
-    "spin",
-    "spring"
+    "spin"
   ]
 }
