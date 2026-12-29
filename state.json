@@ -5,12 +5,13 @@
     "spin"
   ],
   "mirage": [
-    "bomb",
-    "buddha",
-    "creation",
-    "dark",
+    "eagle",
     "flame",
+    "ghost",
+    "magma",
+    "portal",
     "rocket",
+    "smoke",
     "spin"
   ]
 }
