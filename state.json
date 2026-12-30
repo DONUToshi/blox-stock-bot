@@ -7,12 +7,12 @@
     "spring"
   ],
   "mirage": [
-    "eagle",
-    "ghost",
-    "ice",
-    "magma",
+    "blade",
+    "control",
+    "diamond",
+    "light",
+    "portal",
     "rocket",
-    "sand",
     "spin"
   ]
 }
