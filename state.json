@@ -6,11 +6,11 @@
     "spin"
   ],
   "mirage": [
-    "bomb",
     "diamond",
-    "eagle",
+    "flame",
+    "light",
     "rocket",
-    "sand",
+    "rubber",
     "smoke",
     "spin"
   ]
