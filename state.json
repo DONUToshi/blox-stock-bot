@@ -7,11 +7,11 @@
   ],
   "mirage": [
     "blade",
-    "dark",
+    "bomb",
     "eagle",
-    "flame",
+    "quake",
     "rocket",
-    "sand",
+    "smoke",
     "spin"
   ]
 }
