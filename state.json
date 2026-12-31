@@ -1,17 +1,18 @@
 {
   "normal": [
+    "flame",
+    "ice",
     "rocket",
-    "sand",
-    "smoke",
+    "rubber",
     "spin"
   ],
   "mirage": [
-    "diamond",
+    "buddha",
     "flame",
     "light",
+    "quake",
     "rocket",
-    "rubber",
-    "smoke",
+    "sound",
     "spin"
   ]
 }
