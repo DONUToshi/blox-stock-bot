@@ -7,12 +7,12 @@
     "spin"
   ],
   "mirage": [
-    "buddha",
+    "bomb",
+    "dark",
     "flame",
-    "light",
     "quake",
     "rocket",
-    "sound",
+    "spike",
     "spin"
   ]
 }
