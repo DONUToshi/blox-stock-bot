@@ -9,12 +9,9 @@
     "spin"
   ],
   "mirage": [
-    "blade",
-    "diamond",
     "light",
-    "magma",
     "rocket",
-    "spike",
-    "spin"
+    "spin",
+    "spring"
   ]
 }
