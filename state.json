@@ -1,21 +1,20 @@
 {
   "normal": [
     "dark",
-    "magma",
+    "eagle",
+    "portal",
     "rocket",
-    "sand",
     "smoke",
-    "sound",
-    "spin",
-    "spring"
+    "spike",
+    "spin"
   ],
   "mirage": [
     "blade",
     "diamond",
     "light",
-    "love",
-    "quake",
+    "magma",
     "rocket",
+    "spike",
     "spin"
   ]
 }
