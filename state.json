@@ -1,12 +1,15 @@
 {
   "normal": [
-    "dark",
+    "bomb",
+    "flame",
     "rocket",
+    "rubber",
+    "sand",
     "spin"
   ],
   "mirage": [
     "dark",
-    "gravity",
+    "flame",
     "rocket",
     "rubber",
     "smoke",
