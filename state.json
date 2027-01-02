@@ -9,13 +9,12 @@
     "spring"
   ],
   "mirage": [
+    "blade",
     "bomb",
-    "dark",
-    "love",
-    "magma",
+    "ghost",
+    "phoenix",
     "rocket",
     "sand",
-    "smoke",
     "spin"
   ]
 }
